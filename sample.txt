@@ -1,0 +1,16 @@
+Welcome to CodeAlpha Automation Project.
+
+For queries contact:
+john@gmail.com
+
+Support team:
+support@company.com
+
+Marketing:
+marketing123@yahoo.com
+
+Duplicate email test:
+john@gmail.com
+
+Admin:
+admin@codealpha.com
